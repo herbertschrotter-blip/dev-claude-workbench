@@ -21,7 +21,7 @@ import subprocess
 import sys
 
 MARKETPLACE = "workbench"
-REPO = "herbertschrotter-blip/claude-workbench"
+REPO = "herbertschrotter-blip/dev-claude-workbench"
 PLUGINS = {"terminal": ["work", "skill-workshop"], "desktop": ["work-hooks"]}
 MIT_HOOKS = {"work", "work-hooks"}  # nur diese haben Optionen (userConfig) und Hooks
 SETTINGS = os.path.join(os.path.expanduser("~"), ".claude", "settings.json")

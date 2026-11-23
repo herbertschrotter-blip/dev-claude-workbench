@@ -5,14 +5,14 @@
 #                       [--codex | --ohne-codex]
 #   sh tools/install.sh --entfernen
 #   Tests: WORKBENCH_REPO=<lokaler Ordner> HOME=<leerer Ordner> sh tools/install.sh --ja --ohne-login ...
-#   curl -fsSL https://raw.githubusercontent.com/herbertschrotter-blip/claude-workbench/main/tools/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/herbertschrotter-blip/dev-claude-workbench/main/tools/install.sh | sh
 #
 # Ablauf wie tools/install.ps1: Bestandsaufnahme -> alle Fragen auf einmal -> installieren (zu altes Claude ersetzen, dann Bereinigung altes npm-claude) (Claude-Installer parallel
 # zu den Paketen) -> Codex CLI (optional, offizieller Installer) -> Marketplace -> einrichten.py (Plugins, Optionen,
 # autoUpdate, skillOverrides, Probe) -> Anmeldung (Claude, Codex).
 # Protokoll fuer --entfernen: ~/.claude/workbench-einrichtung.json. Fehlerquellen: docs/installation.md.
 
-REPO="${WORKBENCH_REPO:-herbertschrotter-blip/claude-workbench}"  # WORKBENCH_REPO: anderes Repo oder lokaler Ordner (Tests)
+REPO="${WORKBENCH_REPO:-herbertschrotter-blip/dev-claude-workbench}"  # WORKBENCH_REPO: anderes Repo oder lokaler Ordner (Tests)
 MARKETPLACE="workbench"
 SAMMEL_NAME="skill-log"  # Sammel-Repo für das Skill-Log: eines je GitHub-Konto, <konto>/skill-log
 CODEX_INSTALLER="https://chatgpt.com/codex/install.sh"  # offizieller Installer der Codex CLI (prüft SHA-256)

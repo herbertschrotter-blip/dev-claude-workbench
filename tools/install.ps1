@@ -1,9 +1,9 @@
 # Einrichtung des Marketplace workbench auf Windows (Windows PowerShell 5.1 oder PowerShell 7).
 #
-#   irm https://raw.githubusercontent.com/herbertschrotter-blip/claude-workbench/main/tools/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/herbertschrotter-blip/dev-claude-workbench/main/tools/install.ps1 | iex
 #   powershell -ExecutionPolicy Bypass -File tools\install.ps1 [-Modus terminal|desktop] [-RechnerName NAME]
 #              [-LogRepo owner/name] [-Ja] [-OhneOverrides] [-Codex | -OhneCodex]
-#   Entfernen:  & ([scriptblock]::Create((irm https://raw.githubusercontent.com/herbertschrotter-blip/claude-workbench/main/tools/install.ps1))) -Entfernen
+#   Entfernen:  & ([scriptblock]::Create((irm https://raw.githubusercontent.com/herbertschrotter-blip/dev-claude-workbench/main/tools/install.ps1))) -Entfernen
 #               bzw. powershell -ExecutionPolicy Bypass -File tools\install.ps1 -Entfernen
 # Protokoll fuer das Entfernen: ~/.claude/workbench-einrichtung.json (was das Skript installiert hat, was schon da war).
 #
@@ -16,7 +16,7 @@
 #
 # Absichtlich nur ASCII, ohne BOM, ohne param()-Block und ohne exit: so laeuft die Datei auch ueber "irm | iex".
 
-$Repo = 'herbertschrotter-blip/claude-workbench'
+$Repo = 'herbertschrotter-blip/dev-claude-workbench'
 $Marketplace = 'workbench'
 $SammelName = 'skill-log'  # Sammel-Repo fuer das Skill-Log: eines je GitHub-Konto, <konto>/skill-log
 $CodexInstaller = 'https://chatgpt.com/codex/install.ps1'  # offizieller Installer der Codex CLI (prueft SHA-256)

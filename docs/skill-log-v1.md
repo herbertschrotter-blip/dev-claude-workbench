@@ -90,7 +90,7 @@ zur Fehlersuche einschalten und danach die Datei löschen.
 Über das Plugin `work` aus dem Marketplace `workbench` (dieses Repo), je Rechner einmal:
 
 ```
-claude plugin marketplace add herbertschrotter-blip/claude-workbench
+claude plugin marketplace add herbertschrotter-blip/dev-claude-workbench
 claude plugin install work@workbench
 ```
 
@@ -123,7 +123,7 @@ genug bleiben, `"cleanupPeriodDays": 365` setzen (Standard 30 Tage). Das Skript 
 
 ## Sammel-Repo und Arbeitszeit
 
-**Sammel-Repo** (Plugin-Option `log_repo` bzw. `SKILL_LOG_REPO`, z. B. `herbertschrotter-blip/skill-log`, **privat**):
+**Sammel-Repo** (Plugin-Option `log_repo` bzw. `SKILL_LOG_REPO`, z. B. `herbertschrotter-blip/dev-claude-skill-log`, **privat**):
 Beim Sitzungsstart startet `plugins/work-hooks/hooks/skill_sync.py` einen Hintergrundprozess, die Sitzung wartet nicht.
 Er klont das Repo beim ersten Mal nach `~/.claude/skill-log-sammel`, holt den Stand (`pull --rebase`), kopiert die
 eigenen Monatsdateien nach `logs/<rechner>/` (Rechner = `log_host`), committet und pusht. Fehler bleiben still, das

@@ -86,12 +86,12 @@ Wirksam ab der nächsten Sitzung. Das Installationsskript richtet sie nicht ein.
 
 ```powershell
 # Windows
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/herbertschrotter-blip/claude-workbench/main/tools/install.ps1))) -Entfernen
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/herbertschrotter-blip/dev-claude-workbench/main/tools/install.ps1))) -Entfernen
 ```
 
 ```sh
 # Linux, macOS
-curl -fsSL https://raw.githubusercontent.com/herbertschrotter-blip/claude-workbench/main/tools/install.sh | sh -s -- --entfernen
+curl -fsSL https://raw.githubusercontent.com/herbertschrotter-blip/dev-claude-workbench/main/tools/install.sh | sh -s -- --entfernen
 ```
 
 Nimmt nur zurück, was im Protokoll als `installiert` steht, jeweils mit Rückfrage: Plugins, Marketplace, `autoUpdate`
@@ -139,7 +139,7 @@ Was das Skript selbst abfängt, steht mit ✓; sonst die Lösung.
 ## Testanleitung Windows
 
 1. Normales PowerShell-Fenster (nicht ISE, nicht „Als Administrator“).
-2. `irm https://raw.githubusercontent.com/herbertschrotter-blip/claude-workbench/main/tools/install.ps1 | iex`
+2. `irm https://raw.githubusercontent.com/herbertschrotter-blip/dev-claude-workbench/main/tools/install.ps1 | iex`
    (direkt nach einem Push kann GitHub noch einige Minuten den alten Stand liefern – dann die Adresse mit dem
    Commit-Hash statt `main` verwenden).
 3. Prüfen: Gesamt- und Aufgabenbalken stehen oben fest und scrollen nicht mit; alle Fragen kommen am Anfang; danach keine Rückfrage mehr bis zur Anmeldung;

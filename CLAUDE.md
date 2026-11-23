@@ -16,7 +16,7 @@ HA. Das Skill-Log dieses Rechners liegt unter `/data/home/.claude/skill-log/` (`
 
 - Profil-Version: 1
 - Projekt-ID: claude-workbench
-- Repo: herbertschrotter-blip/claude-workbench
+- Repo: herbertschrotter-blip/dev-claude-workbench
 - Branch-Policy: fixed:main
 
 ### Checks

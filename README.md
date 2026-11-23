@@ -21,13 +21,13 @@ Skill lädt. Alles kommt als Plugin über den Marketplace `workbench`.
 **Windows** (PowerShell):
 
 ```powershell
-irm https://raw.githubusercontent.com/herbertschrotter-blip/claude-workbench/main/tools/install.ps1 | iex
+irm https://raw.githubusercontent.com/herbertschrotter-blip/dev-claude-workbench/main/tools/install.ps1 | iex
 ```
 
 **Linux, macOS, Home-Assistant-Add-on:**
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/herbertschrotter-blip/claude-workbench/main/tools/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/herbertschrotter-blip/dev-claude-workbench/main/tools/install.sh | sh
 ```
 
 Das Skript prüft zuerst ohne Netz, was schon da ist, und stellt dann **alle Fragen auf einmal**:
@@ -105,13 +105,13 @@ Ablauf, Protokoll, Entfernen und Fehlerquellen: [`docs/installation.md`](./docs/
 Windows (PowerShell):
 
 ```powershell
-irm https://raw.githubusercontent.com/herbertschrotter-blip/claude-workbench/main/tools/install.ps1 | iex
+irm https://raw.githubusercontent.com/herbertschrotter-blip/dev-claude-workbench/main/tools/install.ps1 | iex
 ```
 
 Linux, macOS, Home-Assistant-Add-on (mit Optionen nach `sh -s --`):
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/herbertschrotter-blip/claude-workbench/main/tools/install.sh | sh -s -- --host laptop
+curl -fsSL https://raw.githubusercontent.com/herbertschrotter-blip/dev-claude-workbench/main/tools/install.sh | sh -s -- --host laptop
 ```
 
 Optionen: `--modus terminal|desktop`, `--host <name>`, `--log-repo <owner/name>`, `--ja` (alle Vorschläge annehmen),
@@ -123,7 +123,7 @@ Die Logik steht in [`tools/einrichten.py`](./tools/einrichten.py).
 **Von Hand** (in Claude Code; in der Shell gehen dieselben Befehle als `claude plugin …`):
 
 ```
-/plugin marketplace add herbertschrotter-blip/claude-workbench
+/plugin marketplace add herbertschrotter-blip/dev-claude-workbench
 /plugin install work@workbench
 /plugin install skill-workshop@workbench      # nur wer selbst an Skills arbeitet
 ```
@@ -143,7 +143,7 @@ ab Werk **aus**. Einschalten über `/plugin` → Marketplaces → `workbench` �
 ```json
 "extraKnownMarketplaces": {
   "workbench": {
-    "source": { "source": "github", "repo": "herbertschrotter-blip/claude-workbench" },
+    "source": { "source": "github", "repo": "herbertschrotter-blip/dev-claude-workbench" },
     "autoUpdate": true
   }
 }

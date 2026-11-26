@@ -19,7 +19,7 @@ Werte aus den Review-Profilen von BPM und Heidi. Sie zeigen, wie die Felder der 
 |------|-----------|-----|-------|
 | Review-Ablage | Ordner der CGR-Serien + `INDEX.md` | `Docs/Referenz/chatgpt-reviews/` | `docs/chatgpt-reviews/` |
 | Themen | erlaubte `<thema>`-Werte (kebab-case) | skillsystem, docs-refactor, bpm-architektur, datenschutz-dbschema | heidi-v2, karte, backend, geraeteprofil |
-| GitHub-Repo | Owner/Repo für den Repo-Zugriff-Block | aus INDEX.md Projekt-Metadaten | `herbertschrotter-blip/herbert-smarthome` |
+| GitHub-Repo | Owner/Repo für den Repo-Zugriff-Block | aus INDEX.md Projekt-Metadaten | `herbertschrotter-blip/archiv-privat-ha-config` |
 | Pflicht-Block | Abschnitt, der in jedem Initialprompt steht | „Frühphase“ (keine Migration, Reset statt Backward-Compat) | „Regeln des Neubaus“: Bauplan Abschnitt 2 in Kurzform, Paritätsregel (Abweichung nur mit PD-Eintrag), Entitäts-Vertrag eingefroren, v1 nur Referenz |
 | Kontextquelle | woraus „Projektkontext“ im Prompt gebaut wird | Quickloads + Invarianten (DOC-STANDARD Kap. 8) | Bauplan Abschnitt 2 (Regeln), 4 (Vertrag), 7 (Seiten), die betroffene Karte aus 8, HANDOFF 3e; max. 3–5 Blöcke |
 | Reviewer-Rolle | Rolle im Prompt | „erfahrener .NET/WPF-Architekt“ | „erfahrener Frontend-Architekt für Web Components / Home Assistant“ |

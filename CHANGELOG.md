@@ -8,6 +8,12 @@ Format: Umgekehrte Chronologie (neueste zuerst). Versions-Tags folgen Semantic V
 
 ---
 
+## [v0.78.1] — 2026-11-26
+
+- **skills/chatgpt-review, Fix:** `references/beispiele.md`, Tabelle „Profilwerte BPM und Heidi“: GitHub-Repo von Heidi
+  heißt nach der Umbenennung der Repos `herbertschrotter-blip/archiv-privat-ha-config` (vorher `herbert-smarthome`,
+  archiviert). Sonst unverändert (Safe Patch).
+
 ## [v0.78.0] — 2026-11-18
 
 - **skills/projekt-anlegen, docs/skill-profile-v1.md, Feature:** Neues optionales Profilfeld

@@ -13,3 +13,4 @@ Smartphone arbeitet und dort nicht hochladen kann.
 
 | Skill | Version | Commit | Lieferung | offen seit |
 |---|---|---|---|---|
+| chatgpt-review | v0.78.1 | 3486ee3 | Zip (SKILL.md + references/, 4 Dateien) | 26.11.2026 |

@@ -8,6 +8,14 @@ Format: Umgekehrte Chronologie (neueste zuerst). Versions-Tags folgen Semantic V
 
 ---
 
+## [v0.78.2] — 2026-12-03
+
+- **skills/neustart, Fix:** `references/stacks/home-assistant.md`, Abschnitt „Prüfen“: Neustart nur bei geändertem
+  Python-Code unter `custom_components/` (statt allgemein „geänderte `custom_components/`“). Ändert sich bei einer
+  eigenen Integration nur die Seite und meldet sie ihre Seite beim Laden neu an, reicht das Neuladen des Eintrags
+  (`homeassistant.reload_config_entry`) ohne Abstimmung; danach Seite neu laden lassen (Herbert, 03.12.2026). Sonst
+  unverändert (Safe Patch).
+
 ## [v0.78.1] — 2026-11-26
 
 - **skills/chatgpt-review, Fix:** `references/beispiele.md`, Tabelle „Profilwerte BPM und Heidi“: GitHub-Repo von Heidi

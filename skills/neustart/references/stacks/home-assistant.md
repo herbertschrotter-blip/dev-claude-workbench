@@ -11,7 +11,12 @@ Claude-Add-on läuft dabei weiter, die Sitzungen bleiben offen.
     Ergebnis im Protokoll bzw. in den Benachrichtigungen lesen
 - Reicht ein Reload (nur Automationen, Skripte, Szenen, Templates, Helfer einer schon geladenen Domäne), keinen
   Neustart machen: Reload in dem Skill, der die Änderung macht. Neustart braucht es für neue Integrationen,
-  geänderte `custom_components/`, neue Helfer-Domänen und `configuration.yaml`-Abschnitte ohne Reload.
+  geänderten Python-Code unter `custom_components/`, neue Helfer-Domänen und `configuration.yaml`-Abschnitte ohne
+  Reload.
+- Ändert sich bei einer eigenen Integration nur die Seite (JS/CSS) und meldet die Integration ihre Seite beim Laden
+  des Eintrags neu an (Adresse mit Version oder Stand der Datei), reicht das Neuladen dieses Eintrags
+  (`homeassistant.reload_config_entry`) – ohne Neustart und ohne Abstimmung mit anderen Sitzungen. Danach dem Nutzer
+  sagen, dass er die offene Seite neu laden muss.
 
 ## Neu starten
 

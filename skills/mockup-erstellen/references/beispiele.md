@@ -1,7 +1,7 @@
 # Beispielwerte BPM und Heidi
 
 Werte aus den Mockup-Profilen von BPM und Heidi. Sie zeigen, wie die Felder gefüllt werden, und gelten als Rückfall für
-BPM, wenn dort das Profil fehlt (`../SKILL.md#Voraussetzung: Skill-Profil`). Für jedes andere Projekt gilt nur dessen
+BPM, wenn dort das Profil fehlt (`ablauf.md#Ohne Skill-Profil`). Für jedes andere Projekt gilt nur dessen
 eigenes Profil.
 
 ## Inhalt

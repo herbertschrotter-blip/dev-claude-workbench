@@ -8,6 +8,14 @@ Format: Umgekehrte Chronologie (neueste zuerst). Versions-Tags folgen Semantic V
 
 ---
 
+## [v0.78.5] — 2026-12-07
+
+- **skills/mockup-erstellen, Refactor:** SKILL.md von 324 auf 192 Zeilen (Körper 19.404 → 13.148 Zeichen, ≈ −32 %
+  Tokens je Ladung), Description wie v0.78.4, keine Regel gestrichen. Neu: `references/ablauf.md` (Auswahlfragen, ohne
+  Skill-Profil, Docs laden, bestehende Mockups prüfen, Commit-Vorschlag), `references/html.md` (HTML-Regeln); der
+  Schritt „HTML-Regeln“ steht im Workflow vor der Vorschau. Sitemap-Verbote in einer Zeile. Inventar:
+  `docs/skill-refactors/2026-12-07-mockup-erstellen.md`.
+
 ## [v0.78.4] — 2026-12-07
 
 - **skills/mockup-erstellen, Fix:** Description geschärft (1005 Zeichen): löst auch bei einem Mockup zu einem Ablauf oder

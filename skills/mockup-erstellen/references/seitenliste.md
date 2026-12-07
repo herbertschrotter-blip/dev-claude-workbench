@@ -159,7 +159,7 @@ Erzeugt aus `seitenliste_vorlage.html`:
 - Das Theme wird, wo möglich, aus den Stilen der App erzeugt und nie von Hand geändert: Stile in der App ändern
   (code-erstellen), dann den Befehl aus `Mockup.Theme` ausführen. Kann ein Stack das nicht, liegt es von Hand gepflegt in
   einer Datei.
-- Seiten brauchen die Theme-Dateien und sind deshalb nicht allein öffenbar (`../SKILL.md#Standalone-fähig`).
+- Seiten brauchen die Theme-Dateien und sind deshalb nicht allein öffenbar (`html.md#Standalone-fähig`).
 - Der Token-Abgleich entfällt für erzeugte Theme-Dateien. Er gilt für alles, was in der Seite oder im von Hand gepflegten
   Theme-Teil steht.
 - Interaktiv heißt: Seiten, Zustände und Hauptknöpfe sind klickbar, Knöpfe führen zur nächsten Seite. Keine echte Logik.

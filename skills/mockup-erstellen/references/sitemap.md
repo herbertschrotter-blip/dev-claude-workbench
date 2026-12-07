@@ -1,7 +1,7 @@
 # Sitemap und Klick-Navigation (Profil „Sitemap: ja“)
 
 Gilt für mockup-erstellen, wenn das Mockup-Profil „Sitemap / Klick-Navigation: ja“ sagt (BPM). Ablage, Design-Quelle,
-Workflow und HTML-Regeln stehen in `SKILL.md`.
+Workflow und HTML-Regeln stehen in `SKILL.md` und `html.md`.
 
 ## Inhalt
 

@@ -117,3 +117,6 @@ keine
   pruefen.md und cowork.md; Spalte „bei `none`“ für Versionsregel = Standard-Zuordnung; README-Liste ergänzt. Alle
   nachgeprüft und behoben.
 - **Alt→Neu:** 69 IDs mit Zustand; Neu-Orte vom Gutachter nachgelesen. **Neu→Alt:** keine neue Regel.
+- **Prüfskript:** `tools/validate-skills.ps1` per GitHub Actions nach dem Push von 1171dd7: grün.
+- **Routing-Eval** (`--tag git-commit-helper`, 3 Läufe, 07.12.2026): 7 Fälle, alle 1.00 / 100 %; Report
+  `quality/evals/results/2026-12-07T23-28-36-295Z/`.

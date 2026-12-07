@@ -15,3 +15,6 @@ Smartphone arbeitet und dort nicht hochladen kann.
 |---|---|---|---|---|
 | chatgpt-review | v0.78.1 | 3486ee3 | Zip (SKILL.md + references/, 4 Dateien) | 26.11.2026 |
 | neustart | v0.78.2 | 077e3a8 | Zip (SKILL.md + references/, 3 Dateien) | 03.12.2026 |
+| mockup-erstellen | v0.78.5 | bd4a372 | Zip (SKILL.md + references/, 7 Dateien) | 07.12.2026 |
+| git-commit-helper | v0.78.6 | 1171dd7 | Zip (SKILL.md + references/, 5 Dateien) | 07.12.2026 |
+| doc-pflege | v0.78.7 | ddd653f | Zip (SKILL.md + references/, 5 Dateien) | 07.12.2026 |

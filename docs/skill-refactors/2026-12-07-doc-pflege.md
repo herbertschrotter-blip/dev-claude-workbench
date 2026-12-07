@@ -112,3 +112,6 @@ keine
   „für ihren Bereich“ im VERBOTEN; „von einem Referenzverhalten“; Fundstelle von „Fehlende Werte“; „Pflicht bei
   Dateizugriff“; „Nur wenn … echte Doc-Arbeit“. Alle nachgeprüft und behoben.
 - **Alt→Neu:** 64 IDs mit Zustand; Neu-Orte vom Gutachter nachgelesen. **Neu→Alt:** keine neue Regel mit Wirkung.
+- **Prüfskript:** `tools/validate-skills.ps1` per GitHub Actions nach dem Push von ddd653f: grün.
+- **Routing-Eval** (`--tag doc-pflege`, 3 Läufe, 07.12.2026): 26 Fälle, alle 1.00 / 100 %; Report
+  `quality/evals/results/2026-12-07T23-06-57-330Z/`.

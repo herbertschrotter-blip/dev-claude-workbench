@@ -145,3 +145,6 @@ keine
   Seitenlisten-Felder als „keine Pflichtfelder“ gekennzeichnet; beispiele.md verweist auf ablauf.md#Ohne Skill-Profil;
   README-Liste ergänzt. Alle nachgeprüft und behoben.
 - **Alt→Neu:** 92 IDs mit Zustand; Neu-Orte vom Gutachter nachgelesen. **Neu→Alt:** neu nur N001.
+- **Prüfskript:** `tools/validate-skills.ps1` per GitHub Actions nach dem Push von bd4a372: grün.
+- **Routing-Eval** (`--tag mockup-erstellen`, 3 Läufe, 07.12.2026): 24 Fälle, alle 1.00 / 100 %; dazu die 4 neuen Fälle aus v0.78.4; Report
+  `quality/evals/results/2026-12-07T23-05-12-348Z/`.

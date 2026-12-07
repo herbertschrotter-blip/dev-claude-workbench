@@ -197,6 +197,6 @@ nur, wenn der Schritt dran ist.
   Test-Verbot, „schon grün“, Modus-Kurzform, R029, README, INDEX-Überschrift) – alle nachgeprüft und behoben.
 - **Neu→Alt:** jede normative Aussage der neuen SKILL.md und der drei neuen references gehört zu einer ID; neu ist nur
   N001.
-- **Prüfskript:** `tools/validate-skills.ps1` läuft auf dem HA nicht (kein PowerShell); Ergebnis per GitHub Actions nach
-  dem Push.
-- **Routing-Eval:** offen (nach dem Commit, `--tag code-erstellen`).
+- **Prüfskript:** `tools/validate-skills.ps1` per GitHub Actions nach dem Push von 35e71a4: grün.
+- **Routing-Eval** (`--tag code-erstellen`, 3 Läufe, 07.12.2026): 43 Fälle, alle 1.00 / 100 %; Report
+  `quality/evals/results/2026-12-07T14-34-56-666Z/`.

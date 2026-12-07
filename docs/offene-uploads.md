@@ -15,3 +15,4 @@ Smartphone arbeitet und dort nicht hochladen kann.
 |---|---|---|---|---|
 | chatgpt-review | v0.78.1 | 3486ee3 | Zip (SKILL.md + references/, 4 Dateien) | 26.11.2026 |
 | neustart | v0.78.2 | 077e3a8 | Zip (SKILL.md + references/, 3 Dateien) | 03.12.2026 |
+| code-erstellen | v0.78.3 | 35e71a4 | Zip (SKILL.md + references/, 11 Dateien) | 07.12.2026 |

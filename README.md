@@ -340,7 +340,7 @@ Der Body enthält je nach Skill: Zweck, Vorrang/Delegation, Kernregeln, Ablauf, 
 
 ### Progressive Disclosure — am Beispiel `tracker`
 
-Der `tracker`-Skill nutzt Progressive Disclosure: Die `SKILL.md` enthält nur Kernregeln und Routing-Tabelle, Details liegen in 16 `references/`-Dateien (anker-system, anti-patterns, batch-protocol, beispiele, chat-url-handling, clickup-fields, clickup-tools, complete-task, cowork, create-task, issue-task, review-workflow, search-and-status, split-and-relations, start-task, update-task). Auch `code-erstellen` hat `references/` (beispiele, cowork, `stacks/`: csharp-wpf, home-assistant, python, typescript-lit).
+Der `tracker`-Skill nutzt Progressive Disclosure: Die `SKILL.md` enthält nur Kernregeln und Routing-Tabelle, Details liegen in 16 `references/`-Dateien (anker-system, anti-patterns, batch-protocol, beispiele, chat-url-handling, clickup-fields, clickup-tools, complete-task, cowork, create-task, issue-task, review-workflow, search-and-status, split-and-relations, start-task, update-task). Auch `code-erstellen` hat `references/` (abschluss, agenten, beispiele, cowork, planung, seitenliste, `stacks/`: csharp-wpf, home-assistant, python, typescript-lit).
 
 > **Operative Regelquelle:** [`skills/tracker/SKILL.md`](./skills/tracker/SKILL.md).
 
@@ -640,7 +640,7 @@ claude-workbench/
 │   ├── chatgpt-review/                    ← SKILL.md + references/ (codex, archiv, beispiele)
 │   ├── code-erstellen/
 │   │   ├── SKILL.md
-│   │   └── references/                ← beispiele, cowork, stacks/
+│   │   └── references/                ← abschluss, agenten, beispiele, cowork, planung, seitenliste, stacks/
 │   ├── doc-pflege/                    ← SKILL.md + references/ (beispiele, cowork)
 │   ├── git-commit-helper/             ← SKILL.md + references/ (beispiele, cowork) + scripts/ (checks.py, Tests)
 │   ├── mockup-erstellen/                 ← SKILL.md + references/ (sitemap, beispiele, cowork)

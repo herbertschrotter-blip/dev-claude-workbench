@@ -1,7 +1,7 @@
 # code-erstellen im Cowork-Chat
 
-Gilt nur im Cowork-Chat. In Claude Code gelten die Abschnitte in `../SKILL.md`; dort ersetzt der Abschnitt
-„Aufgaben-Stichwörter“ den Auto-Anker.
+Gilt nur im Cowork-Chat. In Claude Code gelten die Abschnitte in `../SKILL.md`; dort ersetzt die Auswahlfrage aus
+`abschluss.md#Aufgaben-Stichwörter` den Auto-Anker.
 
 ## Inhalt
 
@@ -27,7 +27,7 @@ existiert), setzt dieser Skill automatisch einen temp-Anker. Das stellt sicher, 
 `conversation_search` wiederfindbar ist.
 
 **Gilt nur im Cowork-Chat.** In Claude Code gibt es weder Chat-Suche noch `[ANKER-LIVE]`-Memory; dort gilt der Abschnitt
-„Aufgaben-Stichwörter“ in `../SKILL.md`. Anker-Präfix = Projekt-Präfix aus der Tracker-Config (`Tracker.Config`;
+„Aufgaben-Stichwörter“ in `abschluss.md`. Anker-Präfix = Projekt-Präfix aus der Tracker-Config (`Tracker.Config`;
 Beispiele: [beispiele.md](beispiele.md#aufgaben-stichwörter)).
 
 Anker-Format + Memory-Registry (Master-Spec): `skills/tracker/references/anker-system.md`, Abschnitte „Anker-Format im

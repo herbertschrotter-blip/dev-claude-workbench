@@ -8,6 +8,17 @@ Format: Umgekehrte Chronologie (neueste zuerst). Versions-Tags folgen Semantic V
 
 ---
 
+## [v0.78.3] — 2026-12-07
+
+- **skills/code-erstellen, Refactor:** SKILL.md von 460 auf 232 Zeilen entschlackt (Körper 26.236 → 15.108 Zeichen,
+  ≈ −42 % Tokens je Ladung), Description unverändert. Kern bleibt in SKILL.md (Zweck, Grenzen, Grundsätze, Skill-Profil,
+  Ablauf als knappe Schritte, Agenten, VERBOTEN); Listen und Vorlagen ziehen in neue references: `planung.md` (ohne
+  Skill-Profil, Auswahlfragen, Modus, Kopf zuerst lesen, Impact Check, Blocking Conditions), `seitenliste.md` (Seiten-
+  und Datenliste vor dem Bau, beim Bau, nach der Auslieferung), `abschluss.md` (Commit-Bericht, Tracker-Abgleich,
+  Aufgaben-Stichwörter). Doppelte VERBOTEN-Punkte gehen in ihren Ablaufschritt auf; Überschriften, auf die andere Skills verweisen, bleiben. Gestrichen nach Freigabe: R014,
+  R017, R084. Regel-Inventar mit Ausgangswert der Skill-Auswertung: `docs/skill-refactors/2026-12-07-code-erstellen.md`
+  (Übergabe 07.12.2026).
+
 ## [v0.78.2] — 2026-12-03
 
 - **skills/neustart, Fix:** `references/stacks/home-assistant.md`, Abschnitt „Prüfen“: Neustart nur bei geändertem

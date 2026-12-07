@@ -8,6 +8,15 @@ Format: Umgekehrte Chronologie (neueste zuerst). Versions-Tags folgen Semantic V
 
 ---
 
+## [v0.78.4] — 2026-12-07
+
+- **skills/mockup-erstellen, Fix:** Description geschärft (1005 Zeichen): löst auch bei einem Mockup zu einem Ablauf oder
+  Thema ohne genannten Screen aus („Mockup zu X“, „Konzept mit Mockups“, „zeig mir mal ein Mockup davon“) und beim
+  Einrichten von Seiten- und Datenliste in einem bestehenden Projekt; neu bei „Do not trigger“: ein neues Projekt
+  anlegen. Anlass: 4 bestätigte Fehler der Skill-Auswertung vom 07.12.2026, dazu die Eval-Fälle
+  `mockup-erstellen-real-rechnungsweg`, `-konzept-mit-mockups`, `-bestehendes-projekt`, `-zeig-mockup`. Sonst
+  unverändert (Safe Patch).
+
 ## [v0.78.3] — 2026-12-07
 
 - **skills/code-erstellen, Refactor:** SKILL.md von 460 auf 232 Zeilen entschlackt (Körper 26.236 → 15.108 Zeichen,

@@ -123,6 +123,10 @@ Stand 30.10.2026, 123 Fälle.
 | `mockup-erstellen-real-generator-quelle` | mockup-erstellen | Pass im Mockup-Generator mockups/quelle/uebersicht.js die Kartenbreite an und bau das Mockup neu. | mockup-erstellen | code-erstellen | normal, echt |
 | `mockup-erstellen-real-abnahme` | mockup-erstellen | Variante 2 ist abgenommen – trag die Abnahme im README des Mockup-Ordners ein. | mockup-erstellen | doc-pflege | normal, echt, Ziel |
 | `mockup-erstellen-real-abnahme-kurz` | mockup-erstellen | Mockup 12 ist abgenommen. | mockup-erstellen | doc-pflege | normal, echt |
+| `mockup-erstellen-real-rechnungsweg` | mockup-erstellen | Mockup zum Rechnungsweg erstellen | mockup-erstellen | code-erstellen | normal, echt |
+| `mockup-erstellen-real-konzept-mit-mockups` | mockup-erstellen | Lass Agenten zum Belegeingang ein Konzept mit Mockups erstellen. | mockup-erstellen | code-erstellen | normal, echt |
+| `mockup-erstellen-real-bestehendes-projekt` | mockup-erstellen | Projekt ha-druckscan (Grundgerüst 0.1.0, schon angelegt). Lies CLAUDE.md und docs/entscheidungen.md.  Aufgabe … | mockup-erstellen | projekt-anlegen | normal, echt |
+| `mockup-erstellen-real-zeig-mockup` | mockup-erstellen | die linie für auftrag und danach sollte eine sein und die einzelnen abschnitte/räume sollten oberhalb oder in … | mockup-erstellen | code-erstellen | normal, echt |
 | `mockup-erstellen-real-seitenliste-erstellen` | mockup-erstellen | Erstelle die Mockup- und DB-Seitenleiste laut Skill. | mockup-erstellen | doc-pflege | normal, echt |
 | `mockup-erstellen-real-seitenliste-laden` | mockup-erstellen | Lade die Seitenliste. | mockup-erstellen | doc-pflege | normal, echt |
 | `skill-update` | skill-pflege | Ergänze im bestehenden chat-wechsel-Skill eine Regel, dass tote Dateiverweise vor der Übergabe gemeldet werden. | skill-pflege | skill-neu | kritisch, Pilot |

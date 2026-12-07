@@ -8,6 +8,14 @@ Format: Umgekehrte Chronologie (neueste zuerst). Versions-Tags folgen Semantic V
 
 ---
 
+## [v0.78.6] — 2026-12-07
+
+- **skills/git-commit-helper, Refactor:** SKILL.md von 302 auf 201 Zeilen (Körper 15.260 → 11.424 Zeichen, ≈ −25 %
+  Tokens je Ladung), Description unverändert, keine Regel gestrichen. Neu: `references/ohne-profil.md` (Rückfall,
+  fehlende Werte, Branch, Push und Prüfläufe ohne Profil), `references/pruefen.md` (Regeln der Prüfläufe, die
+  `scripts/checks.py` umsetzt). Regeln aus „Regeln“ und „Mehrzeilig“ unter „Regeln für die Sequenz“ zusammengeführt;
+  `none`-Bedeutung als Spalte der Feldtabelle. Inventar: `docs/skill-refactors/2026-12-07-git-commit-helper.md`.
+
 ## [v0.78.5] — 2026-12-07
 
 - **skills/mockup-erstellen, Refactor:** SKILL.md von 324 auf 192 Zeilen (Körper 19.404 → 13.148 Zeichen, ≈ −32 %

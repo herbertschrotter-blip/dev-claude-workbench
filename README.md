@@ -641,9 +641,9 @@ claude-workbench/
 │   ├── code-erstellen/
 │   │   ├── SKILL.md
 │   │   └── references/                ← abschluss, agenten, beispiele, cowork, planung, seitenliste, stacks/
-│   ├── doc-pflege/                    ← SKILL.md + references/ (beispiele, cowork)
-│   ├── git-commit-helper/             ← SKILL.md + references/ (beispiele, cowork) + scripts/ (checks.py, Tests)
-│   ├── mockup-erstellen/                 ← SKILL.md + references/ (sitemap, beispiele, cowork)
+│   ├── doc-pflege/                    ← SKILL.md + references/ (ablauf, beispiele, cowork, doku-hinweise)
+│   ├── git-commit-helper/             ← SKILL.md + references/ (beispiele, cowork, ohne-profil, pruefen) + scripts/ (checks.py, Tests)
+│   ├── mockup-erstellen/                 ← SKILL.md + references/ (ablauf, beispiele, cowork, html, seitenliste, sitemap)
 │   ├── projekt-anlegen/                   ← SKILL.md + references/ (generator, grundsatz, github, stacks, windows-netzlaufwerk) + scripts/ (Generator, Tests) + templates/ (Bausteine)
 │   ├── neustart/                          ← SKILL.md + references/ (sitzungen, stacks/) + scripts/sitzungen.py
 │   ├── sitzung/                           ← SKILL.md + references/ (befehle, umgebung) + scripts/sitzung.py

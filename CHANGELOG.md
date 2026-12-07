@@ -8,6 +8,14 @@ Format: Umgekehrte Chronologie (neueste zuerst). Versions-Tags folgen Semantic V
 
 ---
 
+## [v0.78.7] — 2026-12-07
+
+- **skills/doc-pflege, Refactor:** SKILL.md von 403 auf 236 Zeilen (Körper 19.703 → 14.396 Zeichen, ≈ −27 % Tokens je
+  Ladung), Description unverändert, keine Regel gestrichen. Neu: `references/ablauf.md` (Auswahlfragen, ohne
+  Skill-Profil, Vorlage für Schema-Änderungen, Projekt-Init, Neue Doc, Doc umbauen), `references/doku-hinweise.md`
+  (Quelle, typische Fälle, wann nicht). Sitzungsabschluss, Refactoring-Invariante und Prüfen nach dem Schreiben bleiben
+  vollständig in SKILL.md. Inventar: `docs/skill-refactors/2026-12-07-doc-pflege.md`.
+
 ## [v0.78.6] — 2026-12-07
 
 - **skills/git-commit-helper, Refactor:** SKILL.md von 302 auf 201 Zeilen (Körper 15.260 → 11.424 Zeichen, ≈ −25 %
